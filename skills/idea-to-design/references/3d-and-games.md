@@ -3,6 +3,8 @@
 For Three.js code load the matching `threejs-*` skill (fundamentals, loaders, lighting, interaction, performance…).
 They are written for r186: check the project's version, and use Context7 when it differs. Blender MCP and the Unity plugin are for local use.
 
+Ground, cloth, light and colour: [surfaces-and-colour.md](surfaces-and-colour.md), with working code.
+
 ## Pick the engine
 | Need | Use |
 |---|---|
@@ -24,9 +26,23 @@ They are written for r186: check the project's version, and use Context7 when it
 - Muted colour with one accent. Fog to give depth and hide the edge of the world.
 - Match a real photo from the same height and lens; list three differences; fix those; repeat.
 
+## The close-up is the test
+The wide view is easy. Most homemade 3D fails when the camera arrives. Decide the closest distance first, then build
+for it.
+- Everything within about 10 metres of the camera needs real material (fabric, wood, sand, metal) with a texture or
+  procedural grain, a visible thickness, and small parts: seams, ropes, pegs, handles, folds, cushions, a light inside.
+- Openings show depth: an interior with warm light, never a flat coloured rectangle.
+- Dark objects keep visible form. Give them fill light, a rim from the sun and a colour lighter than black.
+- Break repetition: small changes in rotation, scale, folds and props.
+- The ground has footprints, stones or ripples near the camera, and objects sit in it, not on it.
+- If you cannot reach this with code, use a good licensed model or a real photo, or stop the camera further away.
+  A beautiful distance beats an ugly close-up.
+
 ## Camera
 - Move along a curve with a separate look-at target. Ease in and out. No free orbit unless it helps the job.
 - Far, near, inside. Return along the same path.
+- The arrival frame is composed like a photograph: the promised thing (sunset, stage, sea) is in the open part of the
+  frame, nothing blocks it, and the interface covers none of it. Test every choice, not only the first.
 - Never roll or shake on a page people use for buying something.
 
 ## Game feel, in this order

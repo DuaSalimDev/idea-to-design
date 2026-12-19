@@ -43,6 +43,7 @@ Screenshot at 375 and 1440, in each language, then score 1 to 5:
 | Could this belong only to this subject? | 4 |
 | Is the main action clear without reading? | 5 |
 | Does nothing look cut off, overlapping, misaligned or too faint? | 5 |
+| Is there clear space between every control, also in the longest state of a panel? | 5 |
 | Does it hold up beside the reference? | 4 |
 | Arabic: joined letters, right order, comfortable line height? | 5 |
 
@@ -50,8 +51,13 @@ Anything below the pass mark gets fixed and photographed again. Two rounds, then
 
 ## 4. 3D and film test
 - Contact sheet of 8 to 12 moments along the route. Every one should work as a still picture.
+- The ground names itself: you can tell sand from soil from paving at the widest and the closest view.
+- At least three different hues are visible in a tiny version of the picture, with cool shadows against warm light.
 - Ground contact: objects cast shadows and do not float. Scale is believable next to a person or a door.
 - No empty grey background, default materials, harsh white light or objects cut by the camera.
+- The closest frame is as good as the widest one. Look at it full size: plain boxes, flat doors, solid black shapes or
+  bare ground mean it is not finished.
+- What was promised is in the frame and nothing blocks it, for at least three different choices.
 - Picking works by touch, and the chosen thing is unmistakable.
 - Frame rate on a phone. First view size. What appears while it loads.
 

@@ -37,6 +37,9 @@ upgrade, fly to the better place, back out.
 **Must have:** live availability from the real backend; a hold timer once a seat is picked; a plain list
 of the same options for keyboard, screen reader and slow phones; sold-out states that say so.
 
+**The payoff:** "your view" looks *outward* from the chosen place to what makes it worth the price. It never shows the
+neighbours or the back of the object. Each place gets its own view.
+
 **Traps:** tracing hover areas on a different frame than the one shown; doubled stairs or rows mid-flight;
 treating the picture as the source of truth for price or stock.
 
