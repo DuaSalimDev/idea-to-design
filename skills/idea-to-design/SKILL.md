@@ -67,7 +67,8 @@ Nothing fits? Combine the *principles* at the top of recipes.md; do not force a 
 - Real-time 3D when the visitor must move freely or the data is live. Film when the path is fixed
   and realism matters most.
 - Film steps: [film-pipeline.md](references/film-pipeline.md).
-  3D and games: [3d-and-games.md](references/3d-and-games.md).
+  3D and games: [3d-and-games.md](references/3d-and-games.md), and always
+  [surfaces-and-colour.md](references/surfaces-and-colour.md) so ground, cloth and light look real.
 - **Before any paid or outside service:** say the service, the cost and what would be sent, and
   wait for a yes. Never send customer data, private photos or unreleased work.
 - Never install a skill, package or connector without showing it first.
