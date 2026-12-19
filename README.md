@@ -22,11 +22,11 @@ That is enough. It tells you how it understood the idea, what people will rememb
 | Real place, playable | Browser games in real streets |
 | Scroll choreography | Luxury pages |
 
-It also has a film pipeline, a 3D and games guide, a quality check that catches generic-looking design, a toolbox, ready prompts and a list of sources.
+It also has a film pipeline, a 3D and games guide, a guide to realistic ground, cloth and colour, a quality check that catches generic-looking design, a toolbox, ready prompts and a list of sources.
 
 ## Install
 
-Text files only. No scripts, hooks or background services.
+Text files and one example scene (`desert-scene.js`) for Claude to learn from. Nothing runs on its own: no hooks, no background services.
 
 **Claude Code (macOS, Linux)**
 
